@@ -9,7 +9,7 @@
 
 ### 👋 About Me
 
-I’m a protein engineer and computational biologist focused on building machine learning tools for protein design, bioinformatics, and generative biology.
+🔬 I’m a hybrid ML scientist and protein engineer with deep experience in both wet-lab experimentation and machine learning for protein design. My work bridges experimental biochemistry with generative AI to build next-generation tools for accelerating biologics discovery. Most recently, I developed EmbedDiff — a diffusion-based generative model that creates novel protein sequences directly from ESM2 embeddings. The pipeline combines latent space modeling, transformer decoding, and biological validation via BLAST, entropy filtering, t-SNE, and pLDDT-based structure prediction.
 
 - 🧠 Currently developing: [**EmbedDiff**](https://github.com/mgarsamo/EmbedDiff) — a diffusion-based model for generating novel protein sequences from ESM2 embeddings
 - 🧬 Passionate about generative AI in biotech, synthetic biology, and open science
