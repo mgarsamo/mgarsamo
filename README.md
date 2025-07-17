@@ -1,4 +1,66 @@
 ## Hi there 👋
+<h1 align="center">🔬 Melaku Garsamo</h1>
+<p align="center">
+  <em>Protein Engineer • Computational Biologist • ML + Bioinformatics Developer</em><br>
+  <strong>Creator of <a href="https://github.com/mgarsamo/EmbedDiff">EmbedDiff</a> 🧬</strong>
+</p>
+
+---
+
+### 👋 About Me
+
+I’m a protein engineer and computational biologist focused on building machine learning tools for protein design, bioinformatics, and generative biology.
+
+- 🧠 Currently developing: [**EmbedDiff**](https://github.com/mgarsamo/EmbedDiff) — a diffusion-based model for generating novel protein sequences from ESM2 embeddings
+- 🧬 Passionate about generative AI in biotech, synthetic biology, and open science
+- 🧪 Experienced in protein folding, sequence modeling, and structure-function pipelines
+- 🇪🇹 Exploring bio-innovation and biotech entrepreneurship in Ethiopia
+
+---
+
+### 🔧 Skills & Tools
+
+- **Languages**: Python, PyTorch, R, SQL, Bash
+- **ML/BioAI**: ESM2, AlphaFold, Transformers, t-SNE, BLAST
+
+### 🧪 Wet Lab Expertise
+
+- Enzyme characterization: kinetic parameter determination (Km, Vmax, Kcat) using mechanistic modeling  
+- Protein thermal stability analysis: Prometheus Panta, residual activity assays  
+- Protein visualization: SDS-PAGE, Western blot  
+- Molecular biology: PCR, qPCR, site-directed mutagenesis (SDM), Golden Gate Assembly (GGA), high-throughput 384-well cloning  
+- FRET assays for protein-protein interaction  
+- Automated platforms: Tecan, Echo, LabChip, ZAG  
+- Protein purification: SEC-MALS, IEX, affinity purification (FPLC/AKTA, Unicorn software)  
+- Biophysical characterization: DLS, BLI (e.g., Octet® RH96), FT-IR, TGA  
+- Protein quantification: MS, analytical SEC via HPLC  
+- Microscopy: confocal, SEM, EDS  
+- Crystallization screening, genotype screening, Agrobacterium methods  
+- Recombinant protein expression and purification  
+- Tools: Python, R, Excel, GraphPad Prism, SnapGene, PyMOL, genome browsers, Adobe Illustrator, ELNs, DeepDyve, Asana  
+- **Tools**: Git, VS Code, Linux, Conda, Docker, Jupyter
+
+---
+
+### 🚀 Featured Project
+
+#### [📦 EmbedDiff](https://github.com/mgarsamo/EmbedDiff)
+> A modular, latent-diffusion framework for generating novel protein sequences from ESM2 embeddings and decoding them with a transformer.  
+> Includes full visualization pipeline (t-SNE, MDS, entropy/identity filtering), BLAST validation, and report generation.
+
+<p align="center">
+  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig3a_generated_tsne.png" width="80%">
+</p>
+
+---
+
+### 🌍 Let’s Connect
+
+- 🔗 [LinkedIn](https://www.linkedin.com/in/melaku-g-85009268/)
+- ✉️ melaku.garsamo@gmail.com
+- 🧬 [GitHub Projects](https://github.com/mgarsamo?tab=repositories)
+
+---
 
 <!--
 **mgarsamo/mgarsamo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
