@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there <span style="animation: wave 2s infinite;">👋</span>, I am Melaku!
 <h1 align="center">🔬 Melaku Garsamo</h1>
 <p align="center">
   <em>Protein Engineer • Computational Biologist • ML + Bioinformatics Developer</em><br>
