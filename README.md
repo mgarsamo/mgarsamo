@@ -20,6 +20,7 @@
 ### 🔧 Skills & Tools
 
 - **Languages**: Python, PyTorch, R, SQL, Bash
+- **Tools**: Git, Docker, VS Code, Conda, Jupyter, SnapGene, PyMOL, Prism, ELN, Tableau
 - **ML/BioAI**: ESM2, AlphaFold, Transformers, t-SNE, BLAST
 
 ### 🧪 Wet Lab Expertise
