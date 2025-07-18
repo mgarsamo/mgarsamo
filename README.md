@@ -67,7 +67,7 @@
 
 **🔍 Cosine Similarity Distributions**
 <p align="center">
-  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5b_identity_histogram.png" width="80%">
+  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5d_all_histograms.png" width="80%">
   <br><em>Cosine similarity between natural/natural, natural/generated, and generated/generated protein embeddings.</em>
 </p>
 
