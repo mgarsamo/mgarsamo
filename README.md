@@ -51,7 +51,7 @@
 ---
 **🧠 Latent Space Embedding Comparison**
 <p align="center">
-  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig3a_generated_tsne.png" width="80%">
+  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5f_tsne_domain_overlay.png" width="80%">
   <br><em>t-SNE projection of real vs. generated protein embeddings.</em>
 </p>
 
