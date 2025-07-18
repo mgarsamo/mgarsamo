@@ -50,6 +50,8 @@
 > **EmbedDiff** is a generative machine learning pipeline for **de novo protein design**, leveraging **ESM2 embeddings**, a **latent diffusion model**, and a **Transformer decoder** to generate novel sequences that are both diverse and biologically meaningful.  
 > The framework includes comprehensive validation tools—**t-SNE**, **MDS**, **cosine similarity**, **entropy vs. identity filtering**, and **BLAST alignment**—plus optional **3D structural assessment** via **ESMFold**, enabling end-to-end evaluation of synthetic proteins.
 
+👉 [Click here to view the live EmbedDiff report](https://mgarsamo.github.io/EmbedDiff/embeddiff_summary_report.html)  
+
 ---
 **🧠 Latent Space Embedding Comparison**
 <p align="center">
