@@ -14,7 +14,6 @@
 - 🧠 Currently developing: [**EmbedDiff**](https://github.com/mgarsamo/EmbedDiff) — a diffusion-based model for generating novel protein sequences from ESM2 embeddings
 - 🧬 Passionate about generative AI in biotech, synthetic biology, and open science
 - 🧪 Experienced in protein folding, sequence modeling, and structure-function pipelines
-- 🇪🇹 Exploring bio-innovation and biotech entrepreneurship in Ethiopia
 
 ---
 
