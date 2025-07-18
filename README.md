@@ -45,11 +45,30 @@
 ### 🚀 Featured Project
 
 #### [📦 EmbedDiff](https://github.com/mgarsamo/EmbedDiff)
-> A modular, latent-diffusion framework for generating novel protein sequences from ESM2 embeddings and decoding them with a transformer.  
-> Includes full visualization pipeline (t-SNE, MDS, entropy/identity filtering), BLAST validation, and report generation.
+> **EmbedDiff** is a next-generation generative pipeline for **de novo protein design**, leveraging **ESM2 embeddings**, a **latent diffusion model**, and a **Transformer decoder** to generate novel sequences that are both diverse and biologically meaningful.  
+> The framework includes comprehensive validation tools—**t-SNE**, **MDS**, **cosine similarity**, **entropy vs. identity filtering**, and **BLAST alignment**—plus optional **3D structural assessment** via **ESMFold**, enabling end-to-end evaluation of synthetic proteins.
 
+---
+**🧠 Latent Space Embedding Comparison**
 <p align="center">
   <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig3a_generated_tsne.png" width="80%">
+  <br><em>t-SNE projection of real vs. generated protein embeddings.</em>
+</p>
+
+---
+
+**📊 Entropy vs. Sequence Identity Filtering**
+<p align="center">
+  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5c_entropy_scatter.png" width="80%">
+  <br><em>Each decoded sequence filtered to balance novelty (entropy) and similarity (identity).</em>
+</p>
+
+---
+
+**🔍 Cosine Similarity Distributions**
+<p align="center">
+  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5b_identity_histogram.png" width="80%">
+  <br><em>Cosine similarity between natural/natural, natural/generated, and generated/generated protein embeddings.</em>
 </p>
 
 ---
