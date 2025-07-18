@@ -1,7 +1,7 @@
 ## Hi there <span style="animation: wave 2s infinite;">👋</span>, I am Melaku!
 <h1 align="center">🔬 Melaku Garsamo</h1>
 <p align="center">
-  <em>Machine Learning Scientist • Protein Engineer • Computational Biologist • Bioinformatics Developer</em><br>
+  <em> Protein Engineer •  Machine Learning Scientist  • Computational Biologist • Bioinformatics Developer</em><br>
   <strong>Creator of <a href="https://github.com/mgarsamo/EmbedDiff">EmbedDiff</a> 🧬</strong><br>
   <a href="https://mgarsamo.github.io/EmbedDiff/embeddiff_summary_report.html"><img src="https://img.shields.io/badge/📊%20View%20Live%20Report-orange"></a>
 
