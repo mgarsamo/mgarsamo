@@ -44,41 +44,73 @@ My work bridges **experimental biochemistry** with **generative AI**, building n
 
 ### 🚀 Featured Projects
 
-#### [📦 EmbedDiff](https://github.com/mgarsamo/EmbedDiff)
-> **EmbedDiff** is a generative ML pipeline for **de novo protein design**, leveraging **ESM2 embeddings**, a **latent diffusion model**, and a **Transformer decoder** to generate novel sequences that are diverse and biologically meaningful.  
-> Includes validation tools—**t-SNE**, **MDS**, **cosine similarity**, **entropy filtering**, and **BLAST alignment**—plus optional **3D structural assessment** via **ESMFold**.
+#### [📦 EmbedDiff](https://github.com/mgarsamo/EmbedDiff) + [🔄 EmbedDiff-Dayhoff](https://github.com/mgarsamo/EmbedDiff-Dayhoff)
 
-👉 [View the live EmbedDiff report](https://mgarsamo.github.io/EmbedDiff/embeddiff_summary_report.html)
+Together, these pipelines form a comparative framework for **de novo protein design with diffusion models**, probing how different protein language models (ESM2 vs Microsoft Dayhoff-3B) shape generative outcomes.
 
-**🧠 Latent Space Embedding Comparison**
-<p align="center">
-  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5f_tsne_domain_overlay.png" width="80%">
-  <br><em>t-SNE projection of real vs. generated protein embeddings (ESM2 backbone).</em>
-</p>
-
-**📊 Entropy vs. Sequence Identity Filtering**
-<p align="center">
-  <img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5c_entropy_scatter.png" width="80%">
-  <br><em>Decoded sequences filtered to balance novelty (entropy) and similarity (identity).</em>
-</p>
+👉 [View the EmbedDiff report](https://mgarsamo.github.io/EmbedDiff/embeddiff_summary_report.html)  
+👉 [View the EmbedDiff-Dayhoff report](https://mgarsamo.github.io/EmbedDiff-Dayhoff/embeddiff_dayhoff_summary_report.html)  
 
 ---
 
-#### [🔄 EmbedDiff-Dayhoff](https://github.com/mgarsamo/EmbedDiff-Dayhoff)
-> **EmbedDiff-Dayhoff** is an **ablation study** that swaps the ESM2 embedding backbone for **Microsoft Dayhoff-3B**.  
-> This pipeline implements end-to-end latent diffusion + transformer decoding using Dayhoff embeddings and evaluates differences in sequence quality, plausibility, and diversity against the ESM2 baseline.
+#### 🧠 Latent Space Embedding Comparison
 
-👉 [View the live EmbedDiff-Dayhoff report](https://mgarsamo.github.io/EmbedDiff-Dayhoff/embeddiff_dayhoff_summary_report.html)
-
-**🧬 Embedding Comparison**
-<p align="center">
-  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig3a_generated_tsne_dayhoff.png" width="80%">
-  <br><em>t-SNE projection of generated protein embeddings using Dayhoff vs. natural sequences.</em>
-</p>
+<table>
+<tr>
+<td align="center"><b>ESM2 Backbone (EmbedDiff)</b></td>
+<td align="center"><b>Dayhoff Backbone (EmbedDiff-Dayhoff)</b></td>
+</tr>
+<tr>
+<td><img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5f_tsne_domain_overlay.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig3a_generated_tsne_dayhoff.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><em>t-SNE projection of real vs. generated protein embeddings (ESM2).</em></td>
+<td align="center"><em>t-SNE projection of real vs. generated protein embeddings (Dayhoff).</em></td>
+</tr>
+</table>
 
 ---
 
-> 🧩 Together, **EmbedDiff** and **EmbedDiff-Dayhoff** form a comparative framework for evaluating how different protein language models influence generative protein design.
+#### 📊 Entropy vs. Sequence Identity Filtering
+
+<table>
+<tr>
+<td align="center"><b>ESM2 Backbone (EmbedDiff)</b></td>
+<td align="center"><b>Dayhoff Backbone (EmbedDiff-Dayhoff)</b></td>
+</tr>
+<tr>
+<td><img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5c_entropy_scatter.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5c_entropy_scatter_dayhoff.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><em>Entropy vs. identity trade-off for generated sequences (ESM2).</em></td>
+<td align="center"><em>Entropy vs. identity trade-off for generated sequences (Dayhoff).</em></td>
+</tr>
+</table>
+
+---
+
+#### 🔍 Cosine Similarity Distributions
+
+<table>
+<tr>
+<td align="center"><b>ESM2 Backbone (EmbedDiff)</b></td>
+<td align="center"><b>Dayhoff Backbone (EmbedDiff-Dayhoff)</b></td>
+</tr>
+<tr>
+<td><img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5d_all_histograms.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5d_all_histograms_dayhoff.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><em>Cosine similarity distributions for natural vs generated (ESM2).</em></td>
+<td align="center"><em>Cosine similarity distributions for natural vs generated (Dayhoff).</em></td>
+</tr>
+</table>
+
+---
+
+> 🧩 These side-by-side comparisons highlight how **embedding backbones** influence protein generative models—revealing trade-offs in domain separation, entropy/identity balance, and sequence similarity.
 
 ---
 
