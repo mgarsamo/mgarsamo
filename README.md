@@ -62,7 +62,7 @@ Together, these pipelines form a comparative framework for **de novo protein des
 </tr>
 <tr>
 <td><img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5f_tsne_domain_overlay.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig_tsne_by_domain_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5f_tsne_domain_overlay_dayhoff.png" width="100%"></td>
 </tr>
 <tr>
 <td align="center"><em>t-SNE projection of real vs. generated protein embeddings (ESM2).</em></td>
@@ -81,7 +81,7 @@ Together, these pipelines form a comparative framework for **de novo protein des
 </tr>
 <tr>
 <td><img src="https://github.com/mgarsamo/EmbedDiff/raw/main/figures/fig5c_entropy_scatter.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5f_tsne_domain_overlay_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5c_entropy_scatter_dayhoff.png" width="100%"></td>
 </tr>
 <tr>
 <td align="center"><em>Entropy vs. identity trade-off for generated sequences (ESM2).</em></td>
