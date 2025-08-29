@@ -15,7 +15,7 @@
 My work bridges **experimental biochemistry** with **generative AI**, building next-generation tools to accelerate biologics discovery.  
 
 - 🧠 Currently developing: **EmbedDiff** (ESM2 backbone) and **EmbedDiff-Dayhoff** (Dayhoff ablation) — exploring how different protein language models affect generative protein design
-- 🧬 Passionate about generative AI in biotech, synthetic biology, and open science
+- 🧬 Passionate about generative AI in biotech, and synthetic biology
 - 🧪 Experienced in protein folding, sequence modeling, and structure-function pipelines
 
 ---
