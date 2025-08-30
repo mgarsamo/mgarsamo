@@ -94,7 +94,7 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 
 ---
 
-## 🔬 Decoder Training — Cross-Entropy Loss
+## 🔬 latent Diffusion Training — Cross-Entropy Loss
 
 <table>
 <tr>
@@ -102,8 +102,8 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 <td align="center"><b>Dayhoff</b></td>
 </tr>
 <tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5a_decoder_loss_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5a_decoder_loss_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig2b_loss_esm2.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig2b_loss_dayhoff.png" width="100%"></td>
 </tr>
 </table>
 
@@ -169,17 +169,12 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 
 ## 🧮 Perplexity (ESM-2 Placeholder vs Dayhoff Results)
 
-> Replace the left placeholder with your ESM-2 perplexity plot once ready.
 
 <table>
 <tr>
-<td align="center"><b>ESM-2 (placeholder)</b></td>
 <td align="center"><b>Dayhoff (available)</b></td>
 </tr>
 <tr>
-<td>
-  <img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/perplexity_placeholder_esm2.png" alt="Perplexity Placeholder (ESM-2)" width="100%">
-</td>
 <td>
   <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_comprehensive_comparison.png" alt="Perplexity Comparison (Dayhoff)" width="100%">
   <br>
