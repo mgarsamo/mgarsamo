@@ -54,7 +54,7 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 
 ---
 
-## 🧩 Domain Overlay — Real vs Generated (t-SNE)
+## 🧭 Domain-Colored t-SNE (Overview)
 
 <table>
 <tr>
@@ -62,10 +62,12 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 <td align="center"><b>Dayhoff</b></td>
 </tr>
 <tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5f_tsne_domain_overlay_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5f_tsne_domain_overlay_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig_tsne_by_domain_esm2.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig_tsne_by_domain_dayhoff.png" width="100%"></td>
 </tr>
 </table>
+
+---
 
 
 ---
@@ -105,70 +107,7 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 </tr>
 </table>
 
----
-
-## 🧪 Similarity Structure — Cosine & MDS
-
-**Real–Real**
-
-<table>
-<tr>
-<td align="center"><b>ESM-2 (cosine)</b></td>
-<td align="center"><b>ESM-2 (MDS)</b></td>
-</tr>
-<tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5a_real_real_cosine_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5a_real_real_mds_esm2.png" width="100%"></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center"><b>Dayhoff (cosine)</b></td>
-<td align="center"><b>Dayhoff (MDS)</b></td>
-</tr>
-<tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5a_real_real_cosine_dayhoff.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5a_real_real_mds_dayhoff.png" width="100%"></td>
-</tr>
-</table>
-
-**Gen–Gen**
-
-<table>
-<tr>
-<td align="center"><b>ESM-2 (cosine)</b></td>
-<td align="center"><b>ESM-2 (MDS)</b></td>
-</tr>
-<tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5b_gen_gen_cosine_esm2.png" width="100%"></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center"><b>Dayhoff (cosine)</b></td>
-<td align="center"><b>Dayhoff (MDS)</b></td>
-</tr>
-<tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5b_gen_gen_cosine_dayhoff.png" width="100%"></td>
-</tr>
-</table>
-
-**Real–Gen (cross-set)**
-
-<table>
-<tr>
-<td align="center"><b>ESM-2</b></td>
-<td align="center"><b>Dayhoff</b></td>
-</tr>
-<tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5c_real_gen_cosine_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5c_real_gen_cosine_dayhoff.png" width="100%"></td>
-</tr>
-</table>
-
----
+----
 
 ## 🧮 Entropy vs Sequence Identity
 
@@ -211,7 +150,9 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 
 ---
 
-## 🧭 Domain-Colored t-SNE (Overview)
+
+
+## 🧩 Domain Overlay — Real vs Generated (t-SNE)
 
 <table>
 <tr>
@@ -219,12 +160,10 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 <td align="center"><b>Dayhoff</b></td>
 </tr>
 <tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig_tsne_by_domain_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig_tsne_by_domain_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5f_tsne_domain_overlay_esm2.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5f_tsne_domain_overlay_dayhoff.png" width="100%"></td>
 </tr>
 </table>
-
----
 
 
 
