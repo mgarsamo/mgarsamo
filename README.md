@@ -60,7 +60,7 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 ---
 
 ## 🧭 Domain-Colored t-SNE (Overview)  
-> **Takeaway:** Dayhoff embeddings produce slightly tighter domain separation, while ESM-2 preserves broader evolutionary diversity in latent space.  
+> **Takeaway:** ESM-2 embeddings produce slightly tighter domain separation, while Dayhoff preserves broader evolutionary diversity in latent space.  
 
 <table>
 <tr>
