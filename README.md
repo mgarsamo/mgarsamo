@@ -118,7 +118,7 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 ----
 
 ## 🧮 Entropy vs Sequence Identity  
-> **Takeaway:** ESM-2 favors higher-identity but lower-entropy outputs, while Dayhoff explores more novel (higher entropy) regions at the cost of sequence similarity.  
+> **Takeaway:** Both backbones show a comparable global entropy–identity distribution.  
 
 <table>
 <tr>
@@ -134,7 +134,7 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 ---
 
 ## 📊 Identity & Similarity Distributions  
-> **Takeaway:** Identity and cosine similarity histograms reveal overlapping but distinct regimes—ESM-2 emphasizes conservative mutations, Dayhoff emphasizes exploration.  
+> **Takeaway:** Identity and cosine similarity histograms reveal overlapping regimes for both ESM-2 and Dayhoff.  
 
 <table>
 <tr>
