@@ -177,9 +177,6 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 <tr>
 <td>
   <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_comprehensive_comparison.png" alt="Perplexity Comparison (Dayhoff)" width="100%">
-  <br>
-  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_boxplot_dayhoff.png" alt="Perplexity Boxplot (Dayhoff)" width="49%">
-  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_log_boxplot_dayhoff.png" alt="Perplexity Log-Scale Boxplot (Dayhoff)" width="49%">
 </td>
 </tr>
 </table>
