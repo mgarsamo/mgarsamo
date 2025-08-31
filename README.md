@@ -4,7 +4,7 @@
   <em> Protein Engineer • Machine Learning Scientist • Computational Biologist </em><br>
   <strong>Creator of <a href="https://github.com/mgarsamo/EmbedDiff_ESM">EmbedDiff-ESM</a> 🧬 and <a href="https://github.com/mgarsamo/EmbedDiff-Dayhoff">EmbedDiff-Dayhoff</a> 🔄</strong><br>
   <a href="https://mgarsamo.github.io/EmbedDiff_ESM/embeddiff_esm2_summary_report.html"><img src="https://img.shields.io/badge/📊%20View%20EmbedDiff-ESM%20Report-orange"></a>
-  <a href="https://mgarsamo.github.io/EmbedDiff-Dayhoff/embeddiff_dayhoff_summary_report.html"><img src="https://img.shields.io/badge/📊%20View%20Dayhoff%20Report-blue"></a>
+  <a href="https://mgarsamo.github.io/EmbedDiff-Dayhoff/index.html"><img src="https://img.shields.io/badge/📊%20View%20Dayhoff%20Report-blue"></a>
 </p>
 
 ---
