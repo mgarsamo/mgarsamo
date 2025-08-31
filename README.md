@@ -183,7 +183,7 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 
 <table>
 <tr>
-<td align="center"><b>Dayhoff (available)</b></td>
+<td align="center"><b> ESM-2 vs Dayhoff</b></td>
 </tr>
 <tr>
 <td>
