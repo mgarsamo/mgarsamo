@@ -187,7 +187,9 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 </tr>
 <tr>
 <td>
-  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_comprehensive_comparison.png" alt="Perplexity Comparison (Dayhoff)" width="100%">
+  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/identity_overlay_esm2_vs_dayhoff.png" alt="Identity Comparison" width="100%">
+  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/entropy_overlay_esm2_vs_dayhoff.png" alt="Entropy Comparison" width="100%">
+  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/perplexity_comprehensive_comparison.png" alt="Perplexity Comparison" width="100%">
 </td>
 </tr>
 </table>
