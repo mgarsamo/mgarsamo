@@ -153,8 +153,8 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 <td align="center"><b>Dayhoff — All cosine histograms</b></td>
 </tr>
 <tr>
-<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/fig5d_all_histograms_esm2.png" width="100%"></td>
-<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/fig5d_all_histograms_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff_ESM/raw/main/figures/identity_score_overlay_comparison_esm2_vs_dayhoff.png" width="100%"></td>
+<td><img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/entropy_overlay_esm2_vs_dayhoff.png" width="100%"></td>
 </tr>
 </table>
 
