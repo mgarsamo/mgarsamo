@@ -11,7 +11,7 @@
 
 ### 👋 About Me
 
-🔬 I’m a hybrid protein engineer and ML scientist with deep experience in both wet-lab experimentation and machine learning for protein design.  
+🔬 I'm a hybrid protein engineer and ML scientist with deep experience in both wet-lab experimentation and machine learning for protein design.  
 I bridge **experimental biochemistry** with **generative AI**, building next-gen tools to accelerate biologics discovery.
 
 - 🧠 Currently developing: **EmbedDiff-ESM** (ESM-2 backbone) and **EmbedDiff-Dayhoff** (Dayhoff ablation) — exploring how protein LMs affect generative design
@@ -55,7 +55,7 @@ Complementary pipelines for **de novo protein design with diffusion models**, pr
 
 ## 📑 Comparative Benchmark: EmbedDiff-ESM2 vs EmbedDiff-Dayhoff  
 
-I developed and compared two parallel **latent diffusion pipelines for de novo protein design**, each conditioned on a different pretrained embedding backbone: **EmbedDiff-ESM2**, which leverages Meta’s ESM-2 protein language model trained at evolutionary scale, and **EmbedDiff-Dayhoff**, which uses Microsoft’s Dayhoff-3B model trained on clustered UniRef with substitution-aware geometry. Both pipelines share the same workflow—embedding natural protein sequences into latent space, training a denoising diffusion model to learn biologically meaningful manifolds, and decoding embeddings into amino acid sequences with a Transformer-based decoder—followed by rigorous multi-metric evaluation. Unlike traditional structure-based or template-driven design approaches, EmbedDiff explores protein sequence space without structural supervision, enabling us to test how different embedding backbones influence novelty, plausibility, and functional diversity. To benchmark generated sequences, I combined **perplexity scoring with ProtT5**, **t-SNE domain clustering**, **logistic regression probes**, **entropy vs identity trade-offs**, **cosine similarity distributions**, and **domain overlays**, providing a holistic view of backbone performance. Our results show that both models produce very high-perplexity sequences, confirming that diffusion pushes into novel sequence space beyond the immediate training manifold, while global plausibility remains comparable between ESM-2 and Dayhoff. At the local level, however, differences emerge: ESM-2 tends to generate more conservative, higher-identity outputs that preserve natural priors, whereas Dayhoff explores higher-entropy, more divergent solutions. Together, these findings demonstrate that **embedding choice directly steers generative exploration of protein space**, with ESM-2 offering stability and conservation, and Dayhoff driving evolutionary exploration—two complementary strategies for advancing generative protein engineering.  
+I developed and compared two parallel **latent diffusion pipelines for de novo protein design**, each conditioned on a different pretrained embedding backbone: **EmbedDiff-ESM2**, which leverages Meta's ESM-2 protein language model trained at evolutionary scale, and **EmbedDiff-Dayhoff**, which uses Microsoft's Dayhoff-3B model trained on clustered UniRef with substitution-aware geometry. Both pipelines share the same workflow—embedding natural protein sequences into latent space, training a denoising diffusion model to learn biologically meaningful manifolds, and decoding embeddings into amino acid sequences with a Transformer-based decoder—followed by rigorous multi-metric evaluation. Unlike traditional structure-based or template-driven design approaches, EmbedDiff explores protein sequence space without structural supervision, enabling us to test how different embedding backbones influence novelty, plausibility, and functional diversity. To benchmark generated sequences, I combined **perplexity scoring with ProtT5**, **t-SNE domain clustering**, **logistic regression probes**, **entropy vs identity trade-offs**, **cosine similarity distributions**, **domain overlays**, and **AlphaFold2 structural validation**, providing a holistic view of backbone performance. Our results show that both models produce very high-perplexity sequences, confirming that diffusion pushes into novel sequence space beyond the immediate training manifold, while global plausibility remains comparable between ESM-2 and Dayhoff. At the local level, however, differences emerge: ESM-2 tends to generate more conservative, higher-identity outputs that preserve natural priors, whereas Dayhoff explores higher-entropy, more divergent solutions. Together, these findings demonstrate that **embedding choice directly steers generative exploration of protein space**, with ESM-2 offering stability and conservation, and Dayhoff driving evolutionary exploration—two complementary strategies for advancing generative protein engineering.  
 
 ---
 
@@ -194,20 +194,35 @@ I developed and compared two parallel **latent diffusion pipelines for de novo p
 </tr>
 </table>
 
-<!--
-ESM-2 perplexity drop-in instructions:
-1) Save your figure at: figures/perplexity_placeholder_esm2.png (or update the src path above).
-2) Keep alt text descriptive: e.g., "Perplexity of generated sequences (ESM-2)".
-3) If you also produce CSV (e.g., perplexity_scores.csv), link it in the repo for reproducibility.
--->
+---
+
+## 🧬 AlphaFold2 Structural Validation (ESM-2 vs Dayhoff)
+> **Takeaway:** Dayhoff shows slight structural advantages with higher mean pLDDT (62.41 vs 60.50) and pTM scores (0.596 vs 0.559), though differences are not statistically significant—validating both models produce comparable structural quality.
+
+<table>
+<tr>
+<td align="center"><b>Structural Quality Comparison</b></td>
+</tr>
+<tr>
+<td>
+  <img src="https://github.com/mgarsamo/EmbedDiff-Dayhoff/raw/main/figures/af2_esm_vs_dayhoff_comparison.png" alt="AlphaFold2 Structural Validation" width="100%">
+</td>
+</tr>
+</table>
+
+**Key Structural Metrics:**
+- **High-confidence sequences (pLDDT > 70):** Dayhoff 25% vs ESM-2 12.5%
+- **Good structural quality (pTM > 0.5):** Both models ~75-88%
+- **Statistical significance:** Not significant (p > 0.05), confirming comparable quality
+- **Winner:** Dayhoff by small margins, but both models validate as viable alternatives
 
 ---
 
-> These side-by-side comparisons reveal how the **embedding backbone** steers generative design — domain separation, entropy/identity trade-offs, and similarity structure all shift with the latent geometry learned by ESM-2 vs Dayhoff.
+> These side-by-side comparisons reveal how the **embedding backbone** steers generative design — domain separation, entropy/identity trade-offs, similarity structure, and structural quality all shift with the latent geometry learned by ESM-2 vs Dayhoff.
 
 ---
 
-### 🌍 Let’s Connect
+### 🌍 Let's Connect
 
 - 🔗 <a href="https://www.linkedin.com/in/melaku-g-85009268/">LinkedIn</a>  
 - ✉️ melaku.garsamo@gmail.com  
