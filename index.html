@@ -109,10 +109,11 @@
         /* Hero Section */
         .hero-section {
             margin-top: 70px;
-            padding: 80px 20px;
+            padding: 100px 40px;
             background: white;
             position: relative;
             overflow: hidden;
+            width: 100%;
         }
 
         .hero-section::before {
@@ -121,8 +122,20 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 300px;
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            height: 400px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+            z-index: 0;
+        }
+        
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
             z-index: 0;
         }
 
@@ -301,33 +314,29 @@
 
         /* Main Container */
         .container {
-            max-width: 1400px;
-            width: 95%;
-            margin: 20px auto;
-            padding: 60px 40px;
+            width: 100%;
+            margin: 0;
+            padding: 0;
             background: white;
-            box-shadow: var(--shadow-xl);
             position: relative;
-            border-radius: 0;
-        }
-        
-        @media (max-width: 1400px) {
-            .container {
-                width: 90%;
-                padding: 50px 35px;
-            }
-        }
-        
-        @media (min-width: 1600px) {
-            .container {
-                width: 85%;
-                max-width: 1600px;
-            }
         }
 
         section {
-            margin: 60px 0;
+            padding: 80px 0;
             animation: fadeIn 0.8s ease-out;
+            width: 100%;
+        }
+        
+        section > *:not(table):not(.comparison-intro):not(.project-header):not(.contact-section):not(blockquote) {
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        
+        section:nth-child(even) {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.02) 0%, rgba(118, 75, 162, 0.02) 100%);
         }
 
         @keyframes fadeIn {
@@ -530,57 +539,86 @@
         .project-header {
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             color: white;
-            padding: 40px;
-            border-radius: 15px;
-            margin-bottom: 40px;
-            box-shadow: var(--shadow-lg);
+            padding: 60px;
+            border-radius: 20px;
+            margin: 40px auto;
+            max-width: 1280px;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .project-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
         }
 
         .project-header h3 {
             color: white;
             margin: 0;
-            font-size: 2em;
+            font-size: 2.2em;
+            position: relative;
+            z-index: 1;
         }
 
         .project-links {
-            margin-top: 20px;
+            margin-top: 25px;
             display: flex;
             gap: 15px;
             flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
         }
 
         .project-links a {
             color: white;
             background: rgba(255, 255, 255, 0.2);
-            padding: 10px 20px;
-            border-radius: 25px;
+            padding: 12px 28px;
+            border-radius: 30px;
             text-decoration: none;
             transition: all 0.3s ease;
             backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            font-weight: 500;
         }
 
         .project-links a:hover {
-            background: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary-color);
             transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
         }
 
         /* Comparison Section */
         .comparison-intro {
-            background: var(--bg-light);
-            padding: 40px;
-            border-radius: 15px;
-            margin-bottom: 40px;
-            border-left: 5px solid var(--primary-color);
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+            padding: 50px 60px;
+            border-radius: 20px;
+            margin: 40px auto;
+            max-width: 1280px;
+            border-left: 6px solid var(--primary-color);
+            box-shadow: var(--shadow-md);
+            font-size: 1.05em;
+            line-height: 1.8;
         }
 
         blockquote {
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
             border-left: 5px solid var(--primary-color);
-            padding: 20px 30px;
-            margin: 30px 0;
-            border-radius: 8px;
+            padding: 25px 40px;
+            margin: 40px auto;
+            max-width: 1280px;
+            border-radius: 12px;
             font-style: italic;
             color: var(--text-dark);
+            font-size: 1.05em;
+            box-shadow: var(--shadow-sm);
         }
 
         blockquote strong {
@@ -590,16 +628,27 @@
 
         /* Visualization Tables */
         table {
-            width: 100%;
-            margin: 40px 0;
+            max-width: 1400px;
+            margin: 40px auto;
             border-collapse: separate;
-            border-spacing: 0 20px;
+            border-spacing: 20px;
+            padding: 0 60px;
+            width: 100%;
         }
 
         table td {
-            padding: 20px;
+            padding: 30px;
             text-align: center;
             vertical-align: top;
+            background: white;
+            border-radius: 15px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+        
+        table td:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-5px);
         }
 
         table b {
@@ -615,39 +664,41 @@
             width: 100%;
             height: auto;
             border-radius: 12px;
-            box-shadow: var(--shadow-lg);
+            box-shadow: var(--shadow-md);
             transition: all 0.4s ease;
             background: white;
             display: block;
         }
 
         table img:hover {
-            transform: translateY(-10px) scale(1.02);
+            transform: scale(1.03);
             box-shadow: var(--shadow-xl);
         }
 
         /* Metrics List */
         .metrics-box {
             background: white;
-            padding: 30px;
-            border-radius: 15px;
-            margin: 30px 0;
-            box-shadow: var(--shadow-md);
-            border: 2px solid var(--bg-light);
+            padding: 40px 50px;
+            border-radius: 20px;
+            margin: 40px auto;
+            max-width: 1280px;
+            box-shadow: var(--shadow-lg);
+            border: 2px solid rgba(102, 126, 234, 0.1);
         }
 
         .metrics-box strong {
             color: var(--primary-color);
-            font-size: 1.2em;
+            font-size: 1.3em;
         }
 
         .metrics-box ul {
-            margin-top: 20px;
+            margin-top: 25px;
         }
 
         .metrics-box li {
-            padding: 10px 0 10px 35px;
+            padding: 15px 0 15px 35px;
             border-bottom: 1px solid var(--bg-light);
+            font-size: 1.05em;
         }
 
         .metrics-box li:last-child {
@@ -657,23 +708,53 @@
         /* Contact Section */
         .contact-section {
             text-align: center;
-            padding: 60px 40px;
+            padding: 100px 60px;
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             color: white;
-            border-radius: 20px;
-            margin-top: 60px;
-            box-shadow: var(--shadow-xl);
+            margin-top: 0;
+            box-shadow: none;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .contact-section::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
         }
 
         .contact-section h2 {
             color: white;
             margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
         }
 
         .contact-section h2::after {
             background: white;
             left: 50%;
             transform: translateX(-50%);
+        }
+        
+        .contact-section p {
+            position: relative;
+            z-index: 1;
         }
 
         .contact-links {
@@ -682,6 +763,8 @@
             gap: 30px;
             flex-wrap: wrap;
             margin-top: 30px;
+            position: relative;
+            z-index: 1;
         }
 
         .contact-link {
@@ -690,7 +773,7 @@
             gap: 10px;
             color: white;
             background: rgba(255, 255, 255, 0.2);
-            padding: 15px 30px;
+            padding: 16px 35px;
             border-radius: 50px;
             text-decoration: none;
             font-size: 1.1em;
@@ -704,23 +787,42 @@
             background: white;
             color: var(--primary-color);
             transform: translateY(-5px);
-            box-shadow: var(--shadow-lg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Section Dividers */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.3), transparent);
+            margin: 0;
+            opacity: 1;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         /* Footer */
         footer {
             text-align: center;
-            padding: 30px;
-            background: rgba(255, 255, 255, 0.95);
-            color: var(--text-light);
-            font-size: 0.9em;
+            padding: 40px 60px;
+            background: #2d3748;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95em;
+        }
+        
+        footer p {
+            color: rgba(255, 255, 255, 0.8);
         }
 
         /* Responsive Design */
         @media (max-width: 1200px) {
-            .container {
-                width: 95%;
-                padding: 40px 30px;
+            section > *:not(table):not(.comparison-intro):not(.project-header):not(.contact-section):not(blockquote) {
+                padding-left: 40px;
+                padding-right: 40px;
+            }
+            
+            table {
+                padding: 0 40px;
             }
             
             .hero-content {
@@ -760,9 +862,25 @@
                 justify-content: center;
             }
             
-            .container {
-                width: 90%;
-                padding: 30px 20px;
+            section {
+                padding: 60px 0;
+            }
+            
+            section > *:not(table):not(.comparison-intro):not(.project-header):not(.contact-section):not(blockquote) {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+            
+            table {
+                padding: 0 30px;
+            }
+            
+            .project-header,
+            .comparison-intro,
+            blockquote,
+            .metrics-box {
+                margin-left: 30px;
+                margin-right: 30px;
             }
         }
 
@@ -784,20 +902,18 @@
                 grid-template-columns: 1fr;
             }
 
+            table {
+                border-spacing: 10px;
+                padding: 0 20px;
+            }
+            
             table td {
-                display: block;
-                width: 100%;
-                padding: 10px 0;
+                padding: 20px;
             }
 
             .contact-links {
                 flex-direction: column;
                 gap: 15px;
-            }
-            
-            .container {
-                width: 95%;
-                padding: 20px 15px;
             }
             
             .hero-content {
@@ -806,12 +922,38 @@
             }
             
             .hero-section {
-                padding: 60px 10px;
+                padding: 60px 20px;
+            }
+            
+            section {
+                padding: 40px 0;
+            }
+            
+            section > *:not(table):not(.comparison-intro):not(.project-header):not(.contact-section):not(blockquote) {
+                padding-left: 20px;
+                padding-right: 20px;
             }
             
             .project-header,
             .comparison-intro {
+                padding: 30px 25px;
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+            
+            blockquote,
+            .metrics-box {
                 padding: 25px 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+            
+            .contact-section {
+                padding: 60px 30px;
+            }
+            
+            footer {
+                padding: 30px 20px;
             }
         }
 
