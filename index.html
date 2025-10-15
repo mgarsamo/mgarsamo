@@ -10,6 +10,12 @@
             padding: 0;
             box-sizing: border-box;
         }
+        
+        html {
+            width: 100%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
 
         :root {
             --primary-color: #667eea;
@@ -31,6 +37,8 @@
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             background-attachment: fixed;
             overflow-x: hidden;
+            min-height: 100vh;
+            width: 100%;
         }
 
         /* Navigation Bar */
@@ -51,7 +59,8 @@
         }
 
         .nav-container {
-            max-width: 1200px;
+            max-width: 1400px;
+            width: 90%;
             margin: 0 auto;
             padding: 15px 20px;
             display: flex;
@@ -118,7 +127,8 @@
         }
 
         .hero-content {
-            max-width: 1200px;
+            max-width: 1400px;
+            width: 90%;
             margin: 0 auto;
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -126,6 +136,12 @@
             align-items: center;
             position: relative;
             z-index: 1;
+        }
+        
+        @media (min-width: 1600px) {
+            .hero-content {
+                width: 85%;
+            }
         }
 
         .hero-text {
@@ -285,12 +301,28 @@
 
         /* Main Container */
         .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 40px 20px;
+            max-width: 1400px;
+            width: 95%;
+            margin: 20px auto;
+            padding: 60px 40px;
             background: white;
             box-shadow: var(--shadow-xl);
             position: relative;
+            border-radius: 0;
+        }
+        
+        @media (max-width: 1400px) {
+            .container {
+                width: 90%;
+                padding: 50px 35px;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .container {
+                width: 85%;
+                max-width: 1600px;
+            }
         }
 
         section {
@@ -580,11 +612,13 @@
 
         table img {
             max-width: 100%;
+            width: 100%;
             height: auto;
             border-radius: 12px;
             box-shadow: var(--shadow-lg);
             transition: all 0.4s ease;
             background: white;
+            display: block;
         }
 
         table img:hover {
@@ -683,10 +717,23 @@
         }
 
         /* Responsive Design */
+        @media (max-width: 1200px) {
+            .container {
+                width: 95%;
+                padding: 40px 30px;
+            }
+            
+            .hero-content {
+                width: 95%;
+            }
+        }
+        
         @media (max-width: 968px) {
             .hero-content {
                 grid-template-columns: 1fr;
                 text-align: center;
+                width: 90%;
+                gap: 40px;
             }
 
             .hero-image-wrapper {
@@ -712,15 +759,24 @@
             .hero-cta {
                 justify-content: center;
             }
+            
+            .container {
+                width: 90%;
+                padding: 30px 20px;
+            }
         }
 
         @media (max-width: 640px) {
             .hero-title {
-                font-size: 2.5em;
+                font-size: 2.2em;
             }
 
             .hero-subtitle {
-                font-size: 1.2em;
+                font-size: 1.1em;
+            }
+            
+            .hero-description {
+                font-size: 1em;
             }
 
             .skills-grid,
@@ -738,12 +794,28 @@
                 flex-direction: column;
                 gap: 15px;
             }
+            
+            .container {
+                width: 95%;
+                padding: 20px 15px;
+            }
+            
+            .hero-content {
+                width: 95%;
+                padding: 20px 10px;
+            }
+            
+            .hero-section {
+                padding: 60px 10px;
+            }
+            
+            .project-header,
+            .comparison-intro {
+                padding: 25px 20px;
+            }
         }
 
-        /* Smooth scroll */
-        html {
-            scroll-behavior: smooth;
-        }
+        /* Smooth scroll - already defined above */
 
         /* Scroll animations */
         .fade-in-up {
