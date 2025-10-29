@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://mgarsamo.github.io/mgarsamo/sitemap.xml
+
